@@ -21,7 +21,7 @@ export default function Hero() {
     <section
       id="inicio"
       ref={sectionRef}
-      className="relative h-screen overflow-hidden flex items-center justify-center"
+      className="relative min-h-screen md:h-screen overflow-hidden flex items-center justify-center pt-28 pb-16 md:pt-0 md:pb-0"
     >
       {/* Background Image with Parallax */}
       <div className="absolute inset-0 parallax-bg">
@@ -41,7 +41,7 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         {/* Logo Shield - recortada em bordô */}
-        <div className="mb-8 flex justify-center animate-[fadeIn_1.2s_ease-out]">
+        <div className="mb-10 md:mb-8 flex justify-center animate-[fadeIn_1.2s_ease-out]">
           <img
             src="/assets/site/logo-shield-transparent_a0f663e2.png"
             alt="Nogueira da Gama Assessoria Jurídica"
