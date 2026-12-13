@@ -15,12 +15,12 @@ const areas = [
   {
     icon: Gavel,
     title: "Direito Criminal",
-    description: "Defesa técnica em processos penais de alta complexidade, investigações defensivas, habeas corpus, tribunais do júri e recursos em todas as instâncias — do inquérito ao STF.",
+    description: "Defesa técnica em processos penais, com atenção à prova digital e à cadeia de custódia, investigações defensivas, habeas corpus, tribunais do júri e recursos em todas as instâncias — do inquérito ao STF.",
   },
   {
     icon: Stethoscope,
     title: "Defesa Médica",
-    description: "Atuação especializada na defesa de médicos e profissionais de saúde nas esferas administrativa (CRM e CFM), cível e criminal. Proteção integral da carreira e reputação do profissional.",
+    description: "Atuação especializada na defesa de médicos e profissionais de saúde nas esferas administrativa (CRM e CFM), cível e criminal. Defesa do médico nas esferas ética, cível e criminal, com análise de prontuário e documentos.",
   },
   {
     icon: Scale,
@@ -35,7 +35,7 @@ const areas = [
   {
     icon: Briefcase,
     title: "Direito do Trabalho",
-    description: "Tutela individual e coletiva com expertise em causas de alta complexidade e valor, tanto na defesa de empregados quanto de empregadores.",
+    description: "Tutela individual e coletiva, tanto na defesa de empregados quanto de empregadores.",
   },
   {
     icon: HeartHandshake,
@@ -55,7 +55,7 @@ const areas = [
   {
     icon: FileText,
     title: "Direito Empresarial",
-    description: "Constituição societária, contratos empresariais, recuperação judicial, falência e consultoria corporativa para operações de alta complexidade.",
+    description: "Constituição societária, contratos empresariais, recuperação judicial, falência e consultoria corporativa para operações empresariais.",
   },
 ];
 
@@ -101,8 +101,7 @@ export default function PracticeAreas() {
           </h2>
           <div className="gold-line w-24 mx-auto mb-8" />
           <p className="max-w-2xl mx-auto text-white/70 text-base md:text-lg leading-relaxed" style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "1.15rem" }}>
-            Não somos generalistas. Cada área conta com especialistas dedicados,
-            com formação e experiência aprofundada para enfrentar os desafios mais complexos do Direito.
+            Atuamos com foco em Direito Criminal e Defesa Médica. As demais áreas são atuação complementar.
           </p>
         </div>
 

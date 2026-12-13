@@ -70,7 +70,7 @@ export default function CriminalDuty() {
             >
               A liberdade não espera horário comercial. Nosso plantão criminal funciona
               ininterruptamente — período noturno, finais de semana, feriados e recesso forense —
-              garantindo assistência jurídica imediata quando cada minuto é decisivo.
+              com plantão criminal 24 horas, todos os dias, quando cada minuto é decisivo.
             </p>
 
             <p

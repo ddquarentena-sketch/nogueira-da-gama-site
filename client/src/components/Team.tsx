@@ -3,31 +3,31 @@ import { useEffect, useRef, useState } from "react";
 const teamMembers = [
   {
     name: "Daniel Nogueira da Gama",
-    role: "Sócio-Fundador",
+    role: "Sócio-Fundador | OAB/RJ nº 140.068",
     photo: "/assets/site/daniel-gama_ee2b1816.webp",
     description:
-      "Advogado com ampla experiência em processos de alta complexidade, dedicado à defesa técnica de excelência e ao compromisso inabalável com os interesses de cada cliente.",
+      "Advogado, pós-graduado em Ciências Penais, com estudos sobre prova digital e cadeia de custódia, dedicado à defesa técnica e ao atendimento pessoal de cada cliente.",
   },
   {
     name: "Danielle Lima",
     role: "Advogada Associada",
     photo: "/assets/site/danielle-lima_a6e94a37.webp",
     description:
-      "Profissional comprometida com a advocacia de excelência, atuando com rigor técnico e sensibilidade em causas que exigem atenção especializada.",
+      "Profissional que atua com rigor técnico e sensibilidade em causas que exigem atenção especializada.",
   },
   {
     name: "Lucas Furtado",
     role: "Advogado Associado",
     photo: "/assets/site/lucas-furtado_227e4e60.webp",
     description:
-      "Advogado dedicado à defesa estratégica dos interesses dos clientes, com atuação técnica e assertiva em processos de alta complexidade.",
+      "Advogado dedicado à defesa estratégica dos interesses dos clientes, com atuação técnica e assertiva.",
   },
   {
     name: "Thayna Bizarro",
     role: "Advogada Associada",
     photo: "/assets/site/thayna-bizarro_c5ccef39.webp",
     description:
-      "Profissional com atuação firme e dedicada, comprometida com a tutela integral dos direitos e a busca por resultados concretos.",
+      "Profissional com atuação firme e dedicada, comprometida com a tutela dos direitos dos clientes.",
   },
 ];
 

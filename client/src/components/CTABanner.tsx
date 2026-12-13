@@ -35,7 +35,7 @@ export default function CTABanner() {
           Precisa de assessoria jurídica especializada?
         </h2>
         <p className="text-white/80 max-w-xl mx-auto mb-8 text-base" style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "1.2rem" }}>
-          Agende uma consulta e conte com profissionais que tratam cada caso com a seriedade e a dedicação que ele merece.
+          Agende uma conversa sigilosa e conte com profissionais que tratam cada caso com a seriedade e a dedicação que ele merece.
         </p>
         <a
           href="https://wa.me/5522999034185?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20conversa."

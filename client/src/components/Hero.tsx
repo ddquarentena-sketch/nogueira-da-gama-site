@@ -61,7 +61,7 @@ export default function Hero() {
           className="text-white text-3xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 animate-[fadeInUp_1s_ease-out_0.5s_both]"
           style={{ fontFamily: "'Playfair Display', serif", letterSpacing: "0" }}
         >
-          Há casos que não admitem defesa comum.
+          Casos criminais exigem leitura rigorosa da prova.
         </h1>
 
         {/* Description */}
@@ -84,7 +84,7 @@ export default function Hero() {
           </a>
           <div className="max-w-3xl text-white/70 text-sm md:text-base leading-relaxed">
             <p>Quando o caso é sério, a escolha do advogado é a primeira decisão estratégica.</p>
-            <p>A técnica dos grandes centros. A atenção de quem conhece você pelo nome.</p>
+            <p>Pós-graduação em Ciências Penais e estudos sobre prova digital e cadeia de custódia. A atenção de quem conhece você pelo nome.</p>
           </div>
         </div>
       </div>

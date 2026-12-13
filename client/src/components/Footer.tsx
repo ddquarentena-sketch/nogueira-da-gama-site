@@ -56,7 +56,7 @@ export default function Footer() {
             &copy; {currentYear} Nogueira da Gama Assessoria Jurídica. Todos os direitos reservados.
           </p>
           <p className="text-white/60 text-xs">
-            OAB/RJ — Itaperuna/RJ
+            Daniel Teixeira Nogueira da Gama, OAB/RJ nº 140.068 — Itaperuna/RJ
           </p>
         </div>
       </div>

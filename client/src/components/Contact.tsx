@@ -112,6 +112,7 @@ export default function Contact() {
                   <p className="text-white/50 text-xs uppercase tracking-[0.15em] mb-1">Horário</p>
                   <p className="text-white font-medium">Segunda a Sexta</p>
                   <p className="text-white/70">8h às 18h</p>
+                  <p className="text-white/70">Plantão criminal 24 horas, todos os dias, pelo (22) 99903-4185</p>
                 </div>
               </div>
             </div>
