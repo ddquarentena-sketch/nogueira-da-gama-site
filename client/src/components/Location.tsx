@@ -36,7 +36,7 @@ export default function Location() {
           </h2>
           <div className="gold-line w-24 mx-auto mb-8" />
           <p className="max-w-2xl mx-auto text-white/70 text-base md:text-lg leading-relaxed" style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "1.15rem" }}>
-            Atendimento em Itaperuna/RJ, com atuação jurídica em todo o território nacional.
+            Atendimento em Itaperuna/RJ, nossa base, com atuação jurídica em todo o território nacional.
           </p>
         </div>
 
