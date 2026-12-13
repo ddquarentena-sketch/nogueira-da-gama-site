@@ -64,6 +64,11 @@ const publications = [
     href: "/partilha-de-bens-divorcio-contrato-retrodatado/",
     area: "Família e patrimônio",
   },
+  { title: "Preso em flagrante: as primeiras horas", href: "/preso-em-flagrante-o-que-fazer-primeiras-horas/", area: "Criminal" },
+  { title: "Prontuário médico como documento jurídico", href: "/prontuario-medico-documento-juridico/", area: "Defesa médica" },
+  { title: "Improbidade administrativa e prova do dolo", href: "/improbidade-administrativa-dolo-defesa/", area: "Direito público" },
+  { title: "Aposentadoria rural", href: "/aposentadoria-rural-como-conseguir/", area: "Previdenciário" },
+  { title: "Auxílio-acidente", href: "/auxilio-acidente-quem-tem-direito/", area: "Previdenciário" },
 ];
 
 export default function Insights() {
