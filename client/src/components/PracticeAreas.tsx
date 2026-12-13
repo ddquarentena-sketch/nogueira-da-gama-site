@@ -15,12 +15,20 @@ const areas = [
   {
     icon: Gavel,
     title: "Direito Criminal",
+    href: "/advogado-criminalista-itaperuna/",
     description: "Defesa técnica em processos penais, com atenção à prova digital e à cadeia de custódia, investigações defensivas, habeas corpus, tribunais do júri e recursos em todas as instâncias — do inquérito ao STF.",
   },
   {
     icon: Stethoscope,
     title: "Defesa Médica",
+    href: "/defesa-medica/",
     description: "Atuação especializada na defesa de médicos e profissionais de saúde nas esferas administrativa (CRM e CFM), cível e criminal. Defesa do médico nas esferas ética, cível e criminal, com análise de prontuário e documentos.",
+  },
+  {
+    icon: Scale,
+    title: "Direito Bancário",
+    href: "/direito-bancario/",
+    description: "Golpe do Pix, juros abusivos, consignado não contratado, negativação indevida, contratos e cobranças bancárias, para pessoas e empresas.",
   },
   {
     icon: Scale,
@@ -125,6 +133,11 @@ export default function PracticeAreas() {
               <p className="text-white/60 text-sm leading-relaxed">
                 {area.description}
               </p>
+              {"href" in area && area.href && (
+                <a href={area.href} className="mt-4 inline-block text-[oklch(0.72_0.12_85)] text-xs font-bold uppercase tracking-[0.16em] no-underline">
+                  Saiba mais
+                </a>
+              )}
             </div>
           ))}
         </div>
