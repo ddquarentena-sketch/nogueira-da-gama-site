@@ -8,26 +8,30 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
-const notes = [
-  {
-    icon: BookOpen,
-    label: "Informação útil",
-    title: "Atendimento orientado por estratégia",
-    text: "Cada demanda passa por leitura técnica inicial para definir riscos, urgências, documentos necessários e caminhos jurídicos possíveis.",
-  },
+// Vitrine "Novidades": os artigos mais recentes. Para atualizar, acrescente o novo artigo no topo desta lista (ordem: do mais recente ao mais antigo; a vitrine mostra os três primeiros).
+const latest = [
   {
     icon: Scale,
-    label: "Novidade",
-    title: "Acompanhamento de temas jurídicos relevantes",
-    text: "O escritório acompanha mudanças legislativas, entendimentos dos tribunais e temas de impacto nas áreas criminal, cível, médica e empresarial.",
+    area: "Criminal e flagrante",
+    date: "07/07/2026",
+    title: "Preso em flagrante: por que as primeiras horas valem mais que meses de processo",
+    href: "/preso-em-flagrante-o-que-fazer-primeiras-horas/",
   },
   {
     icon: ShieldCheck,
-    label: "Prevenção",
-    title: "Atuação preventiva e contenciosa",
-    text: "A consultoria preventiva ajuda a reduzir riscos antes do conflito. Quando o litígio já existe, a atuação é conduzida com planejamento probatório e processual.",
+    area: "Defesa médica e prontuário",
+    date: "07/07/2026",
+    title: "A faculdade de medicina não ensina a preencher prontuário (e isso custa caro ao médico)",
+    href: "/prontuario-medico-documento-juridico/",
   },
-];
+  {
+    icon: BookOpen,
+    area: "Previdenciário e auxílio-acidente",
+    date: "07/07/2026",
+    title: "Auxílio-acidente: o benefício do INSS que quase ninguém pede",
+    href: "/auxilio-acidente-quem-tem-direito/",
+  },
+].slice(0, 3);
 
 const publications = [
   {
@@ -107,10 +111,11 @@ export default function Insights() {
         </div>
 
         <div className="grid lg:grid-cols-3 gap-6 mb-14">
-          {notes.map((item, i) => (
-            <article
-              key={item.title}
-              className={`relative bg-white border border-[oklch(0.88_0.01_80)] p-7 group transition-all duration-500 hover:border-[oklch(0.72_0.12_85)]/60 ${
+          {latest.map((item, i) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className={`relative block no-underline bg-white border border-[oklch(0.88_0.01_80)] p-7 group transition-all duration-500 hover:border-[oklch(0.72_0.12_85)]/60 ${
                 visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
               style={{ transitionDelay: `${160 + i * 100}ms` }}
@@ -121,16 +126,16 @@ export default function Insights() {
                   <item.icon className="w-5 h-5 text-[oklch(0.72_0.12_85)]" strokeWidth={1.5} />
                 </div>
                 <span className="text-[oklch(0.35_0.15_25)] text-xs font-bold uppercase tracking-[0.16em]">
-                  {item.label}
+                  {item.area}
                 </span>
               </div>
               <h3 className="text-xl font-bold text-[oklch(0.2_0.005_285)] mb-3" style={{ fontFamily: "'Playfair Display', serif" }}>
                 {item.title}
               </h3>
               <p className="text-[oklch(0.5_0.01_60)] text-sm leading-relaxed">
-                {item.text}
+                Publicado em {item.date}
               </p>
-            </article>
+            </a>
           ))}
         </div>
 
